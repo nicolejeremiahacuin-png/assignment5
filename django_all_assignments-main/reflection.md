@@ -1,0 +1,3 @@
+My experience with coding has been a string of minor triumphs.  The first obstacle is frequently the overwhelming complexity of an issue, which can paralyze one.  By dividing each activity into the smallest possible parts, I've learnt to fight this.  For instance, the setup procedure for Django seemed like a scary black box at first.  My most useful resource turned out to be the official documentation, with its systematic flow and detailed tutorials.
+
+ I concentrated on a single, discrete stage rather than attempting to understand everything at once: first, developing the idea, then an app, and finally, establishing a basic model.  With this strategy, the process was reduced from a daunting undertaking to a doable set of puzzles.
